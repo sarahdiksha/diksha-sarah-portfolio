@@ -312,10 +312,26 @@ footer {
     text-align: center;
   }
 
-  .hero-photo {
-    width: 220px;
-    height: 220px;
-  }
+ 
+.hero-photo {
+    width: 340px;
+    height: 340px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 50%;
+    border: 5px solid var(--gold);
+    box-shadow:
+        0 0 0 7px rgba(197, 164, 109, 0.15),
+        0 15px 40px rgba(0, 0, 0, 0.30);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-photo:hover {
+    transform: scale(1.03);
+    box-shadow:
+        0 0 0 9px rgba(197, 164, 109, 0.20),
+        0 20px 45px rgba(0, 0, 0, 0.35);
+}
 
   .buttons {
     justify-content: center;
