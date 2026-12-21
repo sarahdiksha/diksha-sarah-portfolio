@@ -376,6 +376,28 @@ footer {
     box-shadow: 0 0 0 3px rgba(197, 164, 109, 0.18);
 }
 
+/* Balanced Skills Section Layout */
+#skills .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+#skills .card {
+    height: 100%;
+    box-sizing: border-box;
+}
+
+@media (max-width: 900px) {
+    #skills .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    #skills .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 </style>
 </head>
 
