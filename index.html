@@ -144,15 +144,19 @@ nav a:hover::after {
   margin-top: 30px;
 }
 
+
 .btn {
-  display: inline-block;
-  padding: 12px 23px;
-  background: white;
-  color: var(--navy);
-  text-decoration: none;
-  font-weight: bold;
-  border-radius: 4px;
-  font-size: 14px;
+    display: inline-block;
+    padding: 14px 26px;
+    background: white;
+    color: var(--navy);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 7px;
+    font-size: 14px;
+    border: 1px solid transparent;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.10);
 }
 
 .btn-outline {
@@ -161,9 +165,12 @@ nav a:hover::after {
   color: white;
 }
 
+
 .btn:hover {
-  background: var(--gold);
-  color: var(--navy);
+    background: var(--gold);
+    color: var(--navy);
+    transform: translateY(-3px);
+    box-shadow: 0 9px 20px rgba(0, 0, 0, 0.16);
 }
 
 section {
