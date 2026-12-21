@@ -92,646 +92,332 @@ nav a:hover::after {
   padding: 85px 10%;
 }
 
-.hero-content {
-  max-width: 1100px;
-  margin: auto;
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Diksha Sarah — Investment Banking and Banking Operations portfolio">
+<title>Diksha Sarah | Professional Portfolio</title>
+<style>
+:root {
+  --navy: #10243e;
+  --navy2: #1b3b5b;
+  --gold: #c5a46d;
+  --ink: #26364a;
+  --muted: #617187;
+  --paper: #f5f7fa;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: Inter, Segoe UI, Arial, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.7;
+}
+.container { width: min(1120px, 90%); margin: auto; }
+header {
+  position: sticky; top: 0; z-index: 5;
+  background: #10243ef7;
+  box-shadow: 0 5px 20px #07162922;
+}
+nav {
+  min-height: 70px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 55px;
+  gap: 20px;
 }
-
-.hero-text {
-  flex: 1;
+.brand {
+  font-size: 19px; font-weight: 750;
+  color: white; text-decoration: none;
 }
-
-
-.hero-photo {
-    width: 340px;
-    height: 340px;
-    object-fit: cover;
-    object-position: center top;
-    border-radius: 50%;
-    border: 5px solid var(--gold);
-    box-shadow:
-        0 0 0 7px rgba(197, 164, 109, 0.15),
-        0 15px 40px rgba(0, 0, 0, 0.30);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+.brand span { color: var(--gold); }
+.navlinks { display: flex; gap: 20px; flex-wrap: wrap; }
+.navlinks a {
+  font-size: 13px; color: #e5edf5; text-decoration: none;
 }
-
-.hero-photo:hover {
-    transform: scale(1.03);
-    box-shadow:
-        0 0 0 9px rgba(197, 164, 109, 0.20),
-        0 20px 45px rgba(0, 0, 0, 0.35);
+.navlinks a:hover { color: var(--gold); }
+.hero {
+  background: linear-gradient(120deg, var(--navy), var(--navy2));
+  color: white; padding: 85px 0;
 }
-
-.tagline {
-  color: #d7bd91;
-  letter-spacing: 3px;
-  font-size: 12px;
-  font-weight: bold;
+.hero-inner {
+  display: grid; grid-template-columns: 1.3fr .8fr;
+  align-items: center; gap: 50px;
 }
-
-.hero h1 {
-  font-size: clamp(36px, 5vw, 55px);
-  line-height: 1.2;
-  margin: 20px 0;
+.eyebrow, .section-kicker {
+  color: var(--gold); font-size: 11px;
+  font-weight: 800; letter-spacing: 1.8px;
+  text-transform: uppercase;
 }
-
-.hero h1 span {
-  color: #d7bd91;
+h1 {
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.12; margin: 15px 0;
 }
-
-.hero p {
-  color: #dce5ef;
-  max-width: 600px;
-  font-size: 16px;
+.hero h1 span { color: var(--gold); }
+.hero-copy { max-width: 650px; color: #dce6f0; }
+.photo {
+  width: min(290px, 75vw); aspect-ratio: 1;
+  border-radius: 50%; padding: 7px;
+  border: 1px solid #c5a46d99;
+  background: #ffffff12; justify-self: center;
+  box-shadow: 0 20px 55px #0004;
 }
-
-.buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 14px;
-  margin-top: 30px;
+.photo img {
+  width: 100%; height: 100%; object-fit: cover;
+  object-position: center top; border-radius: 50%;
+  border: 4px solid var(--gold);
 }
-
-
+.actions { display: flex; gap: 13px; flex-wrap: wrap; margin-top: 27px; }
 .btn {
-    display: inline-block;
-    padding: 14px 26px;
-    background: white;
-    color: var(--navy);
-    text-decoration: none;
-    font-weight: bold;
-    border-radius: 7px;
-    font-size: 14px;
-    border: 1px solid transparent;
-    transition: all 0.3s ease;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.10);
+  display: inline-block; padding: 12px 21px;
+  border-radius: 6px; text-decoration: none;
+  font-size: 13px; font-weight: 700; transition: .2s;
 }
-
-.btn-outline {
-  background: transparent;
-  border: 1px solid white;
-  color: white;
+.primary { background: var(--gold); color: var(--navy); }
+.secondary { border: 1px solid #ffffff75; color: white; }
+.btn:hover { transform: translateY(-3px); }
+section { padding: 70px 0; scroll-margin-top: 85px; }
+.section-head { margin-bottom: 28px; }
+h2 { font-size: 32px; color: var(--navy); line-height: 1.25; margin-top: 5px; }
+.intro { color: var(--muted); max-width: 780px; margin-top: 10px; }
+.panel, .card, .skill {
+  background: white; border: 1px solid #e2e8ef;
+  border-radius: 12px; box-shadow: 0 5px 18px #10243e08;
 }
-
-
-.btn:hover {
-    background: var(--gold);
-    color: var(--navy);
-    transform: translateY(-3px);
-    box-shadow: 0 9px 20px rgba(0, 0, 0, 0.16);
-}
-
-section {
-  padding: 75px 10%;
-}
-
-.container {
-  max-width: 1100px;
-  margin: auto;
-}
-
-.section-label {
-  color: #9a7847;
-  letter-spacing: 2px;
-  font-size: 12px;
-  font-weight: bold;
-  margin-bottom: 8px;
-}
-
-.section-title {
-  font-size: 30px;
-  color: var(--navy);
-  margin-bottom: 25px;
-}
-
-
-.about-text {
-    max-width: 900px;
-    color: #536275;
-    font-size: 17px;
-    line-height: 1.9;
-    letter-spacing: 0.2px;
-    margin-bottom: 18px; 
-}
-  
-.about-text p {
-    margin-bottom: 20px;
-}
-.light-section {
-  background: var(--light);
-}
-
+.panel { padding: 30px; }
+.panel p + p { margin-top: 14px; }
 .grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 22px;
 }
-
-.card {
-    background: #ffffff;
-    padding: 30px;
-    border: 1px solid #e2e8ef;
-    border-radius: 12px;
-    transition: all 0.3s ease;
-    box-shadow: 0 4px 15px rgba(16, 36, 62, 0.04);
-}
-
-
+.card { padding: 26px; transition: .25s; }
 .card:hover {
-    transform: translateY(-5px);
-    border-color: #c5a46d;
-    box-shadow: 0 12px 28px rgba(16, 36, 62, 0.13);
+  transform: translateY(-4px); border-color: var(--gold);
+  box-shadow: 0 13px 28px #10243e16;
 }
-
-.card h3 {
-  color: var(--blue);
-  font-size: 18px;
-  margin-bottom: 12px;
+.tag {
+  display: inline-block; color: #8c6b39;
+  background: #f6f0e6; padding: 4px 10px;
+  border-radius: 30px; font-size: 10px;
+  font-weight: 800; letter-spacing: 1px; margin-bottom: 12px;
 }
-
-.card p {
-  color: var(--muted);
-  font-size: 14px;
+h3 { font-size: 18px; color: var(--navy); line-height: 1.35; margin-bottom: 8px; }
+.meta { font-size: 13px; color: #8a6d42; font-weight: 700; margin-bottom: 10px; }
+.card p { font-size: 14px; color: var(--muted); }
+.card p + p { margin-top: 9px; }
+ul { padding-left: 19px; color: var(--muted); font-size: 14px; }
+li + li { margin-top: 5px; }
+.skills {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
 }
-
-.project-number {
-  color: var(--gold);
-  font-size: 13px;
-  font-weight: bold;
-  letter-spacing: 1px;
-  margin-bottom: 12px;
+.skill { padding: 19px; }
+.skill h3 { font-size: 15px; }
+.skill p { font-size: 13px; color: var(--muted); }
+.link {
+  display: inline-block; margin-top: 14px;
+  color: #8a6938; font-weight: 750;
+  text-decoration: none; border-bottom: 1px solid var(--gold);
 }
-
-.education-item {
-  border-left: 3px solid var(--gold);
+.contact { background: var(--navy); color: white; }
+.contact h2 { color: white; }
+.contact .section-kicker { color: var(--gold); }
+.contact .intro { color: #d3deea; }
+.contact-box {
+  display: flex; gap: 35px; flex-wrap: wrap;
+  background: #ffffff0d; border: 1px solid #ffffff22;
+  border-radius: 12px; padding: 24px;
 }
-
-.contact {
-  background: var(--navy);
-  color: white;
-  text-align: center;
+.contact-box small {
+  display: block; color: var(--gold);
+  font-weight: 800; letter-spacing: 1px;
+  text-transform: uppercase;
 }
-
-.contact .section-title {
-  color: white;
-}
-
-.contact p {
-  color: #d5dfeb;
-}
-
-.contact-links {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 25px;
-  margin-top: 25px;
-}
-
-.contact a {
-  color: #e0c69c;
-  text-decoration: none;
-}
-
+.contact-box a { color: white; text-decoration: none; overflow-wrap: anywhere; }
+.contact-box a:hover { color: var(--gold); }
 footer {
-  background: #09192b;
-  color: #aebdce;
-  text-align: center;
-  padding: 22px;
-  font-size: 13px;
+  background: #0b1b2e; color: #aebdce;
+  text-align: center; padding: 18px; font-size: 12px;
 }
-
-@media(max-width: 750px) {
-  header {
-    flex-direction: column;
-    gap: 15px;
-  }
-
-  nav {
-    justify-content: center;
-    gap: 12px;
-  }
-
-  .hero-content {
-    flex-direction: column-reverse;
-    text-align: center;
-  }
-
- 
-.hero-photo {
-    width: 340px;
-    height: 340px;
-    object-fit: cover;
-    object-position: center top;
-    border-radius: 50%;
-    border: 5px solid var(--gold);
-    box-shadow:
-        0 0 0 7px rgba(197, 164, 109, 0.15),
-        0 15px 40px rgba(0, 0, 0, 0.30);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+@media(max-width:760px) {
+  nav { padding: 13px 0; align-items: flex-start; flex-direction: column; }
+  .navlinks { gap: 10px 16px; }
+  .hero { padding: 60px 0; }
+  .hero-inner { grid-template-columns: 1fr; text-align: center; gap: 30px; }
+  .photo { grid-row: 1; width: 210px; }
+  .hero-copy { margin: auto; }
+  .actions { justify-content: center; }
+  .grid { grid-template-columns: 1fr; }
+  .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-
-.hero-photo:hover {
-    transform: scale(1.03);
-    box-shadow:
-        0 0 0 9px rgba(197, 164, 109, 0.20),
-        0 20px 45px rgba(0, 0, 0, 0.35);
+@media(max-width:480px) {
+  .skills { grid-template-columns: 1fr; }
+  .panel { padding: 22px; }
+  h2 { font-size: 28px; }
 }
-
-  .buttons {
-    justify-content: center;
-  }
-
-  section {
-    padding: 55px 7%;
-  }
-}
-  
-/* Work Experience Timeline */
-#experience .card {
-    position: relative;
-    border-left: 4px solid var(--gold);
-    padding-left: 32px;
-    background: linear-gradient(
-        135deg,
-        #ffffff,
-        #f9fafc
-    );
-}
-
-#experience .card::before {
-    content: "";
-    position: absolute;
-    left: -10px;
-    top: 30px;
-    width: 14px;
-    height: 14px;
-    background: var(--gold);
-    border: 3px solid white;
-    border-radius: 50%;
-    box-shadow: 0 0 0 3px rgba(197, 164, 109, 0.18);
-}
-
-/* Balanced Skills Section Layout */
-#skills .grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
-#skills .card {
-    height: 100%;
-    box-sizing: border-box;
-}
-
-@media (max-width: 900px) {
-    #skills .grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-@media (max-width: 550px) {
-    #skills .grid {
-        grid-template-columns: 1fr;
-    }
-}
-
 </style>
 </head>
-
 <body>
 
 <header>
-  <div class="logo">DIKSHA SARAH</div>
-  <nav>
+<nav class="container">
+  <a class="brand" href="#home">Diksha <span>Sarah</span></a>
+  <div class="navlinks">
     <a href="#about">About</a>
     <a href="#experience">Experience</a>
     <a href="#skills">Skills</a>
     <a href="#projects">Projects</a>
     <a href="#education">Education</a>
     <a href="#contact">Contact</a>
-  </nav>
+  </div>
+</nav>
 </header>
 
 <main>
-
-<div class="hero">
-  <div class="hero-content">
-
-    <div class="hero-text">
-      <div class="tagline">INVESTMENT BANKING | BANKING OPERATIONS | FINANCE</div>
-      <h1>Hello, I'm <span>Diksha Sarah.</span></h1>
-
-      <p>
-  CIBOP candidate at Imarticus Learning with an academic
-  background in HR, Economics and Sociology. Developing
-  knowledge in investment banking operations, financial
-  markets, financial analysis, AML, KYC and transaction
-  monitoring, with a strong interest in building a career
-  in the banking and financial services industry.
-</p>
-      <div class="buttons">
-        <a href="#projects" class="btn">Explore My Projects</a>
-        <a href="#contact" class="btn btn-outline">Let's Connect</a>
-      </div>
+<section class="hero" id="home">
+<div class="container hero-inner">
+  <div>
+    <div class="eyebrow">Investment Banking · Banking Operations · Finance</div>
+    <h1>Hello, I'm <span>Diksha Sarah.</span></h1>
+    <p class="hero-copy">
+      A CIBOP candidate at Imarticus Learning with an academic background
+      in Human Resources, Economics and Sociology. I am building my
+      knowledge of investment banking operations, financial markets,
+      AML, KYC and transaction monitoring.
+    </p>
+    <div class="actions">
+      <a class="btn primary" href="#projects">Explore my work</a>
+      <a class="btn secondary" href="#contact">Contact me</a>
     </div>
-
-    <img
-      src="diksha-profile-photo.png"
-      alt="Diksha Sarah - Professional Portrait"
-      class="hero-photo"
-    >
-
+  </div>
+  <div class="photo">
+    <img src="diksha-profile-photo.png" alt="Portrait of Diksha Sarah">
   </div>
 </div>
+</section>
 
 <section id="about">
-  <div class="container">
-    <div class="section-label">GET TO KNOW ME</div>
-    <h2 class="section-title">About Me</h2>
-
-    <div class="about-text">
-      <div class="about-text">
-
-  <p>
-    I am a BA graduate in Human Resource Management,
-    Economics and Sociology, with an academic foundation
-    in commerce through my CEBA studies (Computer Science,
-    Economics, Business Studies and Accountancy) at
-    Bishop Cotton Women's Christian PU College, Bengaluru.
-  </p>
-
-  <p>
-    I have professional experience in recruitment, where I
-    developed communication, coordination, research and
-    interpersonal skills. I am currently pursuing the
-    Certified Investment Banking Operations Professional
-    (CIBOP) programme at Imarticus Learning to build my
-    knowledge of investment banking, financial markets
-    and banking operations.
-  </p>
-
-  <p>
-    I am particularly interested in investment banking
-    operations, financial analysis, capital markets and
-    financial services. I am also developing my understanding
-    of AML, KYC, transaction monitoring and regulatory
-    compliance, with the goal of building a career in the
-    banking and financial services industry.
-  </p>
-
+<div class="container">
+  <div class="section-head">
+    <div class="section-kicker">Profile</div>
+    <h2>About Me</h2>
+  </div>
+  <div class="panel">
+    <p>I am a graduate of St. Joseph's College with a Bachelor's degree in Human Resources, Economics and Sociology. My academic foundation has helped me develop an understanding of people, organisations and economic concepts.</p>
+    <p>I have nine months of experience as an Associate HR at Futurense Technology, where I supported recruitment activities, candidate coordination and communication with hiring teams. This experience strengthened my organisation, communication and documentation skills.</p>
+    <p>I am currently pursuing the Certificate in Investment Banking Operations (CIBOP) programme at Imarticus Learning. I am interested in developing a career in investment banking and banking operations, with a particular focus on financial markets, AML, KYC and transaction monitoring.</p>
+  </div>
 </div>
-  </div>
 </section>
 
-<section id="experience" class="light-section">
-  <div class="container">
-
-    <div class="section-label">MY PROFESSIONAL JOURNEY</div>
-    <h2 class="section-title">Work Experience</h2>
-
-   <div class="grid">
-
-    <div class="card">
-        <div class="project-number">CASE STUDY 01</div>
-        <h3>Danske Bank – Money Laundering Case Study</h3>
-        <p>
-            An academic case study examining the Danske Bank
-            money laundering scandal, AML control failures,
-            compliance weaknesses and lessons for financial institutions.
-        </p>
-        <p><strong>Focus:</strong> AML | Financial Crime | Compliance</p>
-        <p>
-            <a href="Danske-Bank-AML-Case-Study-Diksha-Sarah.pptx"
-               target="_blank" rel="noopener">
-                View / Download Case Study →
-            </a>
-        </p>
-    </div>
-
-    <div class="card">
-        <div class="project-number">RESEARCH 02</div>
-        <h3>Capital Markets & Securities Research</h3>
-       <p>
-    An ongoing Excel research project covering IPOs, FPOs,
-    rights issues, ADRs and GDRs, market capitalisation,
-    commercial papers, certificates of deposit and corporate actions.
-</p>
-        <p>
-            <strong>Focus:</strong> Capital Markets | Financial Research | Excel
-        </p>
-    </div>
-
+<section id="experience">
+<div class="container">
+  <div class="section-head">
+    <div class="section-kicker">Professional background</div>
+    <h2>Work Experience</h2>
+  </div>
+  <div class="grid">
+    <article class="card">
+      <span class="tag">PROFESSIONAL EXPERIENCE</span>
+      <h3>Associate HR</h3>
+      <div class="meta">Futurense Technology · October 2022 – August 2023</div>
+      <ul>
+        <li>Supported recruitment activities and candidate coordination.</li>
+        <li>Assisted with candidate screening and shortlisting.</li>
+        <li>Coordinated interview schedules and follow-ups.</li>
+        <li>Maintained candidate records and recruitment information.</li>
+        <li>Communicated with candidates and hiring teams throughout the recruitment process.</li>
+      </ul>
+    </article>
+  </div>
 </div>
-
-        <h3>Associate HR</h3>
-        <p><strong>Futurense Technology</strong></p>
-
-        <p>
-          Supported recruitment and talent acquisition
-          activities, including candidate screening,
-          shortlisting, interview scheduling and follow-ups.
-        </p>
-
-        <p>
-          Maintained recruitment records and candidate
-          information while coordinating with candidates
-          and hiring teams throughout the recruitment process.
-        </p>
-
-        <p>
-          <strong>Skills:</strong> Recruitment | Candidate
-          Coordination | Communication | Documentation
-          | Stakeholder Management
-        </p>
-      </div>
-    </div>
-
-  </div>
 </section>
 
-
-<section id="skills" class="light-section">
-  <div class="container">
-
-    <div class="section-label">MY PROFESSIONAL INTERESTS</div>
-    <h2 class="section-title">Skills & Areas of Interest</h2>
-
-    <div class="grid">
-
-      <div class="card">
-        <h3>Investment Banking & Finance</h3>
-        <p>
-          Investment banking operations, banking processes,
-          capital markets and financial services.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>AML & KYC</h3>
-        <p>
-          Knowledge of anti-money laundering concepts,
-          KYC processes and customer due diligence.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>Transaction Monitoring</h3>
-        <p>
-          Understanding transaction patterns, unusual
-          activity and financial crime prevention concepts.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>Research & Analysis</h3>
-        <p>
-          Financial research, company analysis,
-          market research and analytical thinking.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>Technical Skills</h3>
-        <p>
-          Microsoft Excel, Microsoft PowerPoint
-          and Microsoft Word.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>Professional Skills</h3>
-        <p>
-          Communication, presentation, recruitment
-          coordination, documentation and teamwork.
-        </p>
-      </div>
-
-    </div>
+<section id="skills">
+<div class="container">
+  <div class="section-head">
+    <div class="section-kicker">Areas of knowledge</div>
+    <h2>Skills & Knowledge</h2>
+    <p class="intro">Core areas I am developing through my studies, research and professional experience.</p>
   </div>
+  <div class="skills">
+    <div class="skill"><h3>Investment Banking & Finance</h3><p>Foundational knowledge of investment banking operations and financial markets.</p></div>
+    <div class="skill"><h3>AML & KYC</h3><p>Understanding of anti-money laundering concepts and customer due diligence.</p></div>
+    <div class="skill"><h3>Transaction Monitoring</h3><p>Developing knowledge of monitoring activity and identifying potentially unusual transactions.</p></div>
+    <div class="skill"><h3>Research & Analysis</h3><p>Financial research, information gathering and organised documentation.</p></div>
+    <div class="skill"><h3>Microsoft Office</h3><p>Microsoft Excel, PowerPoint and Word.</p></div>
+    <div class="skill"><h3>Professional Skills</h3><p>Communication, presentation, coordination, documentation and teamwork.</p></div>
+  </div>
+</div>
 </section>
-
-
 
 <section id="projects">
-    <div class="container">
-
-        <div class="section-label">MY PROFESSIONAL WORK</div>
-        <h2 class="section-title">Projects & Case Studies</h2>
-
-        <p class="about-text">
-            Exploring banking, financial markets and financial crime
-            compliance through academic research and case studies.
-        </p>
-
-        <br>
-
-        <div class="grid">
-
-            <div class="card">
-                <div class="project-number">CASE STUDY 01</div>
-                <h3>Danske Bank – Money Laundering Case Study</h3>
-                <p>
-                    An academic case study examining the Danske Bank
-                    money laundering scandal, AML control failures,
-                    compliance weaknesses and lessons for financial institutions.
-                </p>
-                <p><strong>Focus:</strong> AML | Financial Crime | Compliance</p>
-                <p>
-                    <a href="Danske-Bank-AML-Case-Study-Diksha-Sarah.pptx"
-                       target="_blank" rel="noopener">
-                        View / Download Case Study →
-                    </a>
-                </p>
-            </div>
-
-            <div class="card">
-                <div class="project-number">RESEARCH 02</div>
-                <h3>Capital Markets & Securities Research</h3>
-                <p>
-                    A completed Excel research workbook covering IPOs,
-                    FPOs, rights issues, ADRs and GDRs, market capitalisation,
-                    commercial papers, certificates of deposit and corporate actions.
-                </p>
-                <p>
-                    <strong>Focus:</strong> Capital Markets | Financial Research | Excel
-                </p>
-            </div>
-
-        </div>
-    </div>
-</section>
-
-<section id="education" class="light-section">
-  <div class="container">
-    <div class="section-label">MY BACKGROUND</div>
-    <h2 class="section-title">Education & Certifications</h2>
-
-    <div class="grid">
-
-      <div class="card education-item">
-        <h3>CIBOP Programme</h3>
-        <p>Certified Investment Banking Operations Professional</p>
-        <p>Imarticus Learning | Candidate</p>
-      </div>
-
-      <div class="card education-item">
-        <h3>Bachelor of Arts</h3>
-        <p>Human Resource Management, Economics and Sociology</p>
-        <p>St. Joseph's College</p>
-      </div>
-
-      <div class="card education-item">
-    <h3>Class XII – CEBA</h3>
-    <p>
-        Computer Science, Economics, Business Studies
-        and Accountancy
-    </p>
-    <p>Bishop Cotton Women's Christian PU College, Bengaluru</p>
-    <p>Karnataka State Board</p>
+<div class="container">
+  <div class="section-head">
+    <div class="section-kicker">Selected work</div>
+    <h2>Projects & Case Studies</h2>
+    <p class="intro">Academic case analysis and financial-market research reflecting my developing knowledge of banking and finance.</p>
+  </div>
+  <div class="grid">
+    <article class="card">
+      <span class="tag">CASE STUDY 01</span>
+      <h3>Danske Bank – Money Laundering Case Study</h3>
+      <p>An academic case study examining the Danske Bank money laundering scandal, AML control failures, compliance weaknesses and lessons for financial institutions.</p>
+      <p><strong>Focus:</strong> AML · Financial Crime · Compliance</p>
+      <a class="link" href="Danske-Bank-AML-Case-Study-Diksha-Sarah.pptx" target="_blank" rel="noopener">View / Download Case Study →</a>
+    </article>
+    <article class="card">
+      <span class="tag">RESEARCH 02</span>
+      <h3>Capital Markets & Securities Research</h3>
+      <p>An ongoing research project exploring IPOs, FPOs, rights issues, ADRs and GDRs, market capitalisation, commercial papers, certificates of deposit and corporate actions.</p>
+      <p><strong>Focus:</strong> Capital Markets · Financial Research · Excel</p>
+    </article>
+  </div>
 </div>
-
-      <div class="card education-item">
-        <h3>Strategic Management</h3>
-        <p>Certificate Programme</p>
-        <p>SWAYAM</p>
-      </div>
-
-      
-    </div>
-  </div>
 </section>
 
-<section id="contact" class="contact">
-  <div class="container">
-    <div class="section-label">GET IN TOUCH</div>
-    <h2 class="section-title">Let's Connect</h2>
-
-    <p>
-      Interested in connecting with banking and finance
-      professionals, learning from industry experts and
-      exploring career opportunities.
-    </p>
-
-    <div class="contact-links">
-      <a href="https://github.com/sarahdiksha" target="_blank">
-        GitHub Profile
-      </a>
-
-      <a href="https://www.linkedin.com/" target="_blank">
-        LinkedIn
-      </a>
-    </div>
+<section id="education">
+<div class="container">
+  <div class="section-head">
+    <div class="section-kicker">Academic background</div>
+    <h2>Education & Certifications</h2>
   </div>
+  <div class="grid">
+    <article class="card"><span class="tag">CURRENTLY PURSUING</span><h3>Certificate in Investment Banking Operations (CIBOP)</h3><p>Imarticus Learning</p></article>
+    <article class="card"><span class="tag">UNDERGRADUATE</span><h3>Bachelor of Arts</h3><p>St. Joseph's College · Human Resources, Economics and Sociology</p></article>
+    <article class="card"><span class="tag">PRE-UNIVERSITY</span><h3>Class XII – CEBA</h3><p>Bishop Cotton Women's Christian PU College, Bengaluru · Computer Science, Economics, Business Studies and Accountancy</p></article>
+    <article class="card"><span class="tag">CERTIFICATION</span><h3>Strategic Management</h3><p>SWAYAM</p></article>
+  </div>
+</div>
 </section>
 
+<section class="contact" id="contact">
+<div class="container">
+  <div class="section-head">
+    <div class="section-kicker">Let's connect</div>
+    <h2>Contact</h2>
+    <p class="intro">I welcome opportunities to connect with professionals and explore entry-level opportunities in investment banking and banking operations.</p>
+  </div>
+  <div class="contact-box">
+    <div>
+      <small>Email</small>
+      <a href="mailto:sarahdiksha@gmail.com">sarahdiksha@gmail.com</a>
+    </div>
+    <div>
+      <small>LinkedIn</small>
+      <a href="https://www.linkedin.com/in/diksha-sarah-5449a621b/" target="_blank" rel="noopener">linkedin.com/in/diksha-sarah-5449a621b</a>
+    </div>
+  </div>
+</div>
+</section>
 </main>
 
-<footer>
-  © 2026 Diksha Sarah | Professional Portfolio
-</footer>
+<footer>© 2026 Diksha Sarah · Professional Portfolio</footer>
+</body>
+</html>
 
 </body>
 </html>
